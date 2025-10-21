@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoArte Textil | Cuidar Creando</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #FAF6F0;
+            color: #3A322A;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #FAF6F0;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo img {
+            height: 70px;
+        }
+
+        nav a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: #3A322A;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #7B8D69;
+        }
+
+        .content-section {
+            padding: 80px 5%;
+            text-align: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 40px;
+            color: #A3886D;
+        }
+
+        .hero {
+            background-color: #FAF6F0;
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding-top: 80px;
+            border-bottom: 5px solid #7B8D69;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            color: #A3886D;
+            max-width: 600px;
+            margin-bottom: 30px;
+        }
+
+        .cta-button {
+            background-color: #7B8D69;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            transition: background-color 0.3s;
+        }
+
+        .cta-button:hover {
+            background-color: #A3886D;
+        }
+
+        .team-section {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 60px 5%;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            text-align: left;
+        }
+
+        .member-card {
+            background-color: #FAF6F0;
+            border: 1px solid #EAE3D9;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .member-card h3 {
+            color: #A3886D;
+            margin-bottom: 5px;
+        }
+
+        .member-card p {
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            text-align: left;
+        }
+
+        .product-card {
+            border: 1px solid #EAE3D9;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            background-color: #fff;
+        }
+
+        .product-card h3 {
+            color: #7B8D69;
+            margin-bottom: 10px;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .team-photo {
+            margin-top: 50px;
+            text-align: center;
+        }
+
+        .team-photo img {
+            width: 80%;
+            max-width: 700px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background-color: #3A322A;
+            color: white;
+            padding: 40px 5%;
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        footer a {
+            color: #7B8D69;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #FAF6F0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="Logo.jpg.PNG" alt="Logo EcoArte Textil">
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#quienes-somos">Quiénes Somos</a>
+            <a href="#productos">Productos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1>CUIDAR CREANDO</h1>
+        <p>Emprendimiento ecológico, artesanal y sustentable que transforma residuos en objetos útiles y con diseño.</p>
+        <a href="#productos" class="cta-button">Ver Catálogo</a>
+    </section>
+
+    <section id="quienes-somos" class="content-section team-section">
+        <h2>Quiénes Somos</h2>
+        <div class="team-grid">
+
+            <div class="member-card">
+                <h3>Daniela Posadas</h3>
+                <p><strong>Área:</strong> Dirección General</p>
+                <p><strong>Objetivo:</strong> Liderar y coordinar el emprendimiento, garantizando la organización y calidad de los productos.</p>
+                <p><strong>Funciones:</strong> Definir objetivos estratégicos, supervisar todas las áreas, representar la marca y controlar la calidad.</p>
+                <p><strong>Responsabilidades:</strong> Asegurar la sostenibilidad económica y social del proyecto.</p>
+                <p><strong>Perfil:</strong> Liderazgo, organización y habilidades de comunicación.</p>
+            </div>
+
+            <div class="member-card">
+                <h3>Evelyn Herrera</h3>
+                <p><strong>Área:</strong> Producción</p>
+                <p><strong>Objetivo:</strong> Asistir a la Dirección y participar activamente en la producción artesanal.</p>
+                <p><strong>Funciones:</strong> Corte y confección, apoyo en organización y seguimiento de tareas.</p>
+                <p><strong>Responsabilidades:</strong> Cumplir plazos de producción y asegurar apoyo operativo.</p>
+                <p><strong>Perfil:</strong> Habilidad textil, responsabilidad y compromiso.</p>
+            </div>
+
+            <div class="member-card">
+                <h3>Paula Medina</h3>
+                <p><strong>Área:</strong> Finanzas y Proveedores</p>
+                <p><strong>Objetivo:</strong> Gestionar la administración financiera y el control de proveedores.</p>
+                <p><strong>Funciones:</strong> Presupuestos, balances, control de costos, registros contables y negociación de compras.</p>
+                <p><strong>Responsabilidades:</strong> Asegurar transparencia y calidad en materiales.</p>
+                <p><strong>Perfil:</strong> Conocimientos contables y analíticos, capacidad de negociación.</p>
+            </div>
+
+            <div class="member-card">
+                <h3>Lisette Castro</h3>
+                <p><strong>Área:</strong> Producción y Ventas</p>
+                <p><strong>Objetivo:</strong> Planificar y ejecutar la producción textil, además de gestionar ventas y atención al cliente.</p>
+                <p><strong>Funciones:</strong> Corte, confección, control de insumos y gestión de pedidos.</p>
+                <p><strong>Responsabilidades:</strong> Garantizar calidad y satisfacción del cliente.</p>
+                <p><strong>Perfil:</strong> Conocimientos de confección y habilidades de venta.</p>
+            </div>
+
+            <div class="member-card">
+                <h3>Carolina Campos</h3>
+                <p><strong>Área:</strong> Marketing y Recursos Humanos</p>
+                <p><strong>Objetivo:</strong> Difundir la marca y coordinar la gestión del equipo humano.</p>
+                <p><strong>Funciones:</strong> Crear contenido para redes, definir estética visual y gestionar selección de personal.</p>
+                <p><strong>Responsabilidades:</strong> Mantener coherencia estética y comunicacional.</p>
+                <p><strong>Perfil:</strong> Conocimientos en diseño y redes, habilidades interpersonales.</p>
+            </div>
+        </div>
+
+        <div class="team-photo">
+            <img src="Equipo.jpg.jpg" alt="Equipo de EcoArte Textil">
+        </div>
+    </section>
+
+    <section id="productos" class="content-section">
+        <h2>Nuestros Productos Artesanales</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <h3>Neceser / Cartuchera Estampada</h3>
+                <img src="Azucarero.jpg.jpg" alt="Neceser estampado" class="product-image">
+                <p>Hecha a partir de telas recicladas, con estampado colorido y cierre resistente. Ideal para uso diario.</p>
+            </div>
+            <div class="product-card">
+                <h3>Neceser de Jean Reciclado</h3>
+                <img src="Yerbero.jpg.jpg" alt="Neceser de jean" class="product-image">
+                <p>Confeccionado con denim reutilizado, combina estilo, resistencia y compromiso ambiental.</p>
+            </div>
+            <div class="product-card">
+                <h3>Tote Bag EcoArte</h3>
+                <img src="Totebag.jpg.jpg" alt="Tote bag reciclada" class="product-image">
+                <p>Bolso amplio y cómodo hecho con retazos de jean reciclado, ideal para el uso cotidiano.</p>
+            </div>
+            <div class="product-card">
+                <h3>Estuche Organizadores</h3>
+                <img src="Estuche.jpg.JPG" alt="Estuche organizador" class="product-image">
+                <p>Diseño artesanal con materiales recuperados, ideal para cosméticos o útiles escolares.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <div>
+            <h3>Contáctanos</h3>
+            <p><strong>Dirección General:</strong> Daniela Posadas</p>
+            <p><strong>Teléfono:</strong> <a href="tel:+543815718461">3815718461</a></p>
+            <p><strong>Email:</strong> <a href="mailto:ecoarteICE@gmail.com">ecoarteICE@gmail.com</a></p>
+        </div>
+        <div>
+            <h3>Síguenos</h3>
+            <p>Instagram: <a href="https://instagram.com/ecoarte_" target="_blank">@ecoarte_</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
